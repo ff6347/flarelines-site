@@ -6,33 +6,93 @@ import Layout from '../layouts/Layout.astro';
   <main>
     <hr />
     <h1>Wolfsbit</h1>
+    <p class="tagline">Track your chronic illness journey, your way, your device.</p>
 
     <p>
-      This research explores <mark>on-device small language models</mark> for transforming
-      free-text symptom diaries into structured patient-reported outcome measures (PROMs).
+      Living with chronic illness means good days and bad days. Remembering symptoms
+      for doctor visits is hard when you're exhausted. Wolfsbit helps you <mark>journal
+      your symptoms</mark> with voice-first input and <mark>on-device AI</mark> that
+      keeps your health data private.
+    </p>
+
+    <h2>Features</h2>
+
+    <p>
+      <strong>Voice-first.</strong> Tap the microphone, speak naturally. For days when
+      typing feels like too much.
     </p>
 
     <p>
-      Patients with chronic conditions like systemic lupus erythematosus (SLE) can maintain
-      data sovereignty while providing clinically useful longitudinal data to their healthcare
-      providers.
+      <strong>AI scoring.</strong> On-device AI analyzes your entries and suggests activity
+      scores (0–3). All processing happens locally—your words never leave your phone.
     </p>
 
     <p>
-      Read the <a href="/introduction">introduction</a>, learn about
-      <a href="/approach">our approach</a>, or see the <a href="/references">references</a>.
+      <strong>Doctor reports.</strong> Generate PDF summaries for healthcare providers.
+      See patterns, identify flare-ups.
     </p>
+
+    <h2>Privacy</h2>
+
+    <p>
+      Your health data is stored only on your device. No cloud sync, no accounts, no tracking.
+      Export when you want, delete when you want.
+    </p>
+
+    <p>
+      <a href="/privacy">Privacy Policy</a> / <a href="/terms">Terms of Service</a>
+    </p>
+
+    <h2>Research</h2>
+
+    <p>
+      This app is part of academic research exploring AI-assisted health journaling for
+      chronic illness patients. <a href="/research">Learn about the research</a> or
+      <a href="/beta">join the beta</a>.
+    </p>
+
     <hr />
+
+    <footer>
+      <p>
+        <a href="/privacy">Privacy</a> / <a href="/terms">Terms</a> / <a href="mailto:wolfsbit@inpyjamas.dev">Contact</a>
+      </p>
+      <p class="muted">© 2025–2026 Fabian Morón Zirfas</p>
+    </footer>
   </main>
 </Layout>
 
 <style>
   h1 {
     font-size: 2rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .tagline {
+    color: var(--color-muted);
     margin-bottom: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
   }
 
   p {
     margin-bottom: 1rem;
+  }
+
+  footer {
+    margin-top: 2rem;
+  }
+
+  footer p {
+    margin-bottom: 0.5rem;
+  }
+
+  .muted {
+    color: var(--color-muted);
+    font-size: 0.875rem;
   }
 </style>
