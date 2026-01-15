@@ -4,143 +4,35 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Home">
   <main>
-    <header>
-      <h1>On Device Small Language Models for Symptom Diary P.R.O. Measures</h1>
-      <p class="subtitle">Privacy-preserving AI for chronic condition self-management</p>
-    </header>
+    <hr />
+    <h1>Wolfsbit</h1>
 
-    <section class="abstract">
-      <h2>Abstract</h2>
-      <p>
-        This research explores the use of small language models (SLMs) running entirely on-device
-        to transform free-text symptom diaries into structured patient-reported outcome measures (PROMs).
-        By processing journal entries locally, patients with chronic conditions like systemic lupus
-        erythematosus (SLE) can maintain data sovereignty while providing clinically useful longitudinal
-        data to their healthcare providers.
-      </p>
-    </section>
+    <p>
+      This research explores <mark>on-device small language models</mark> for transforming
+      free-text symptom diaries into structured patient-reported outcome measures (PROMs).
+    </p>
 
-    <section class="highlights">
-      <div class="card">
-        <h3>On-Device Processing</h3>
-        <p>All data stays on the patient's device. No cloud APIs, no privacy risks.</p>
-      </div>
-      <div class="card">
-        <h3>Simple Scoring</h3>
-        <p>Free-text entries are transformed into a 0-3 activity scale for quick clinical assessment.</p>
-      </div>
-      <div class="card">
-        <h3>Low Barrier</h3>
-        <p>Daily journaling without lengthy forms. Write naturally, get structured insights.</p>
-      </div>
-    </section>
+    <p>
+      Patients with chronic conditions like systemic lupus erythematosus (SLE) can maintain
+      data sovereignty while providing clinically useful longitudinal data to their healthcare
+      providers.
+    </p>
 
-    <section class="cta">
-      <a href="/introduction">Read the Introduction</a>
-      <a href="/approach" class="secondary">View the Approach</a>
-    </section>
+    <p>
+      Read the <a href="/introduction">introduction</a>, learn about
+      <a href="/approach">our approach</a>, or see the <a href="/references">references</a>.
+    </p>
+    <hr />
   </main>
 </Layout>
 
 <style>
-  main {
-    max-width: var(--max-width);
-    margin: 0 auto;
-    padding: 3rem 1.5rem;
-  }
-
-  header {
-    text-align: center;
-    margin-bottom: 3rem;
-  }
-
   h1 {
     font-size: 2rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
   }
 
-  .subtitle {
-    color: var(--color-muted);
-    font-size: 1.1rem;
-  }
-
-  h2 {
-    font-size: 1.25rem;
+  p {
     margin-bottom: 1rem;
-    color: var(--color-accent);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-  }
-
-  .abstract {
-    margin-bottom: 3rem;
-  }
-
-  .abstract p {
-    font-size: 1.1rem;
-  }
-
-  .highlights {
-    display: grid;
-    gap: 1.5rem;
-    margin-bottom: 3rem;
-  }
-
-  .card {
-    padding: 1.5rem;
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    background: var(--color-bg);
-    transition: border-color 0.2s;
-  }
-
-  .card:hover {
-    border-color: var(--color-accent);
-  }
-
-  .card h3 {
-    margin-bottom: 0.5rem;
-    color: var(--color-text);
-  }
-
-  .card p {
-    color: var(--color-muted);
-  }
-
-  .cta {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
-  .cta a {
-    padding: 0.75rem 1.5rem;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 500;
-  }
-
-  .cta a:first-child {
-    background: var(--color-accent);
-    color: white;
-  }
-
-  .cta a.secondary {
-    border: 1px solid var(--color-border);
-    color: var(--color-text);
-  }
-
-  .cta a:hover {
-    opacity: 0.9;
-  }
-
-  @media (min-width: 600px) {
-    h1 {
-      font-size: 2.5rem;
-    }
-
-    .highlights {
-      grid-template-columns: repeat(3, 1fr);
-    }
   }
 </style>

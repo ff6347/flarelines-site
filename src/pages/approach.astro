@@ -4,194 +4,103 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Approach">
   <main>
-    <article>
-      <h1>The Approach</h1>
+    <hr />
+    <h1>The Approach</h1>
 
-      <section>
-        <h2>The Problem</h2>
-        <p>
-          Due to the fact that obtaining journal entries to train a local model is challenging,
-          we took a hybrid approach consisting of autobiographical research paired with synthetic data.
-          Since one of the authors themself is a lupus patient, their semi-structured journal entries
-          were used to instruct a state-of-the-art large language model (GPT 5.1) for generating
-          synthetic data. This data was used to fine-tune a small language model (Qwen2.5 3B).
-        </p>
-      </section>
+    <h2>The Problem</h2>
 
-      <section>
-        <h2>The Idea</h2>
-        <p>
-          To give patients the possibility to daily journal their state of well-being, the barrier
-          for entering small free-text entries into the system has to be as low as possible. Filling
-          out lengthy forms or questionnaires on a daily basis won't fit into routines and might
-          only end in no journaling at all.
-        </p>
+    <p>
+      Due to the fact that obtaining journal entries to train a local model is challenging,
+      we took a hybrid approach consisting of <mark>autobiographical research</mark> paired with
+      <mark>synthetic data</mark>. Since one of the authors themself is a lupus patient, their
+      semi-structured journal entries were used to instruct a state-of-the-art large language
+      model (GPT 5.1) for generating synthetic data. This data was used to fine-tune a small
+      language model (Qwen2.5 3B).
+    </p>
 
-        <p>
-          Therefore, we propose a mobile application that can interpret on-device the patient's
-          free-text entries into a simple score:
-        </p>
+    <h2>The Idea</h2>
 
-        <div class="score-table">
-          <div class="score-row">
-            <span class="score score-0">0</span>
-            <span class="label">No activity</span>
-          </div>
-          <div class="score-row">
-            <span class="score score-1">1</span>
-            <span class="label">Mild activity</span>
-          </div>
-          <div class="score-row">
-            <span class="score score-2">2</span>
-            <span class="label">Moderate activity</span>
-          </div>
-          <div class="score-row">
-            <span class="score score-3">3</span>
-            <span class="label">High activity</span>
-          </div>
-        </div>
+    <p>
+      To give patients the possibility to daily journal their state of well-being, the barrier
+      for entering small free-text entries into the system has to be as low as possible. Filling
+      out lengthy forms or questionnaires on a daily basis won't fit into routines and might
+      only end in no journaling at all.
+    </p>
 
-        <p>
-          This dataset can then be transformed into a graph that can be presented to the MHP on
-          the next occasion. The transformation into a graph allows quick assessment by the MHP
-          to see if the patient had several or no flares at all during the last period.
-        </p>
+    <p>
+      Therefore, we propose a mobile application that can interpret on-device the patient's
+      free-text entries into a simple score:
+    </p>
 
-        <p>
-          Since this interpretation happens solely on device, the privacy of the patient is protected
-          and no information leaves the application if the patient doesn't want to.
-        </p>
-      </section>
+    <ul class="score-list">
+      <li><strong>0</strong> = No activity</li>
+      <li><strong>1</strong> = Mild activity</li>
+      <li><strong>2</strong> = Moderate activity</li>
+      <li><strong>3</strong> = High activity</li>
+    </ul>
 
-      <section>
-        <h2>Details</h2>
-        <ul class="details-list">
-          <li>Application Design UI/UX</li>
-          <li>Training
-            <ul>
-              <li>Real Data</li>
-              <li>Synthetic Data</li>
-            </ul>
-          </li>
-          <li>Verification</li>
-          <li>Model Selection</li>
-        </ul>
-      </section>
+    <p>
+      This dataset can then be transformed into a graph that can be presented to the MHP on
+      the next occasion. The transformation into a graph allows quick assessment by the MHP
+      to see if the patient had several or no flares at all during the last period.
+    </p>
 
-      <section>
-        <h2>Future Work</h2>
-        <p>
-          <strong>RLHF (Reinforcement Learning from Human Feedback):</strong> We could take the
-          journal entries and train on them again, incorporating user feedback to improve model accuracy.
-        </p>
-        <p>
-          <strong>Personalized Models:</strong> We could use the journal entries and train only for
-          the specific user and their style of writing, creating a truly personalized experience.
-        </p>
-      </section>
+    <p>
+      Since this interpretation happens solely on device, the privacy of the patient is protected
+      and no information leaves the application if the patient doesn't want to.
+    </p>
 
-      <nav class="page-nav">
-        <a href="/introduction">Introduction</a>
-        <a href="/references">References</a>
-      </nav>
-    </article>
+    <h2>Details</h2>
+
+    <ul>
+      <li>Application Design UI/UX</li>
+      <li>Training (Real Data, Synthetic Data)</li>
+      <li>Verification</li>
+      <li>Model Selection</li>
+    </ul>
+
+    <h2>Future Work</h2>
+
+    <p>
+      <strong>RLHF:</strong> We could take the journal entries and train on them again,
+      incorporating user feedback to improve model accuracy.
+    </p>
+
+    <p>
+      <strong>Personalized Models:</strong> We could use the journal entries and train only for
+      the specific user and their style of writing.
+    </p>
+    <hr />
   </main>
 </Layout>
 
 <style>
-  main {
-    max-width: var(--max-width);
-    margin: 0 auto;
-    padding: 3rem 1.5rem;
-  }
-
   h1 {
     font-size: 2rem;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
   }
 
   h2 {
-    font-size: 1.5rem;
-    margin-top: 2.5rem;
+    font-size: 1.25rem;
+    margin-top: 2rem;
     margin-bottom: 1rem;
-    color: var(--color-accent);
-  }
-
-  section {
-    margin-bottom: 2rem;
   }
 
   p {
     margin-bottom: 1rem;
   }
 
-  .score-table {
-    margin: 1.5rem 0;
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    overflow: hidden;
-  }
-
-  .score-row {
-    display: flex;
-    align-items: center;
-    padding: 0.75rem 1rem;
-    border-bottom: 1px solid var(--color-border);
-  }
-
-  .score-row:last-child {
-    border-bottom: none;
-  }
-
-  .score {
-    width: 2.5rem;
-    height: 2.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    border-radius: 50%;
-    font-weight: 700;
-    margin-right: 1rem;
-  }
-
-  .score-0 { background: #4ade80; }
-  .score-1 { background: #fbbf24; }
-  .score-2 { background: #fb923c; }
-  .score-3 { background: var(--color-accent); }
-
-  .label {
-    color: var(--color-text);
-  }
-
-  .details-list {
-    margin-left: 1.5rem;
-    color: var(--color-muted);
-  }
-
-  .details-list li {
-    margin-bottom: 0.5rem;
-  }
-
-  .details-list ul {
-    margin-top: 0.5rem;
+  ul {
+    margin-bottom: 1rem;
     margin-left: 1.5rem;
   }
 
-  .page-nav {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--color-border);
+  li {
+    margin-bottom: 0.25rem;
   }
 
-  .page-nav a {
-    text-decoration: none;
-    color: var(--color-accent);
-  }
-
-  .page-nav a:hover {
-    text-decoration: underline;
+  .score-list {
+    list-style: none;
+    margin-left: 0;
   }
 </style>
