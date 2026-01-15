@@ -4,6 +4,9 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout title="Home">
   <main>
+    <div class="screenshot-placeholder">
+      <span>App Screenshot</span>
+    </div>
     <hr />
     <h1>Wolfsbit</h1>
     <p class="tagline">Track your chronic illness journey, your way, your device.</p>
@@ -75,6 +78,21 @@ import Layout from '../layouts/Layout.astro';
   }
 
   .muted {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+
+  .screenshot-placeholder {
+    aspect-ratio: 9 / 16;
+    max-width: 280px;
+    margin: 0 auto 2rem;
+    border: 1px dashed var(--color-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .screenshot-placeholder span {
     color: var(--color-muted);
     font-size: 0.875rem;
   }
