@@ -1,0 +1,61 @@
+---
+const navItems = [
+  { href: '/', label: 'Home' },
+  { href: '/introduction', label: 'Introduction' },
+  { href: '/approach', label: 'Approach' },
+  { href: '/references', label: 'References' },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<nav>
+  <a href="/" class="logo">Wolfsbit</a>
+  <ul>
+    {navItems.map(item => (
+      <li>
+        <a href={item.href} class:list={[{ active: currentPath === item.href }]}>
+          {item.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid var(--color-border);
+    background: var(--color-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .logo {
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  a {
+    color: var(--color-muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  a:hover,
+  a.active {
+    color: var(--color-accent);
+  }
+</style>

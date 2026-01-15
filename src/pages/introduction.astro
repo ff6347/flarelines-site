@@ -1,0 +1,143 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Introduction">
+  <main>
+    <article>
+      <h1>Introduction</h1>
+
+      <section>
+        <p>
+          When people with chronic health conditions, in our case systemic lupus erythematosus (SLE),
+          attend their medical health practitioner (MHP) during routine visits, the MHP receives only
+          a snapshot of the patient's current state. This partial view neither captures fluctuations
+          nor provides a reliable insight into the condition's progression since the last visit
+          <a href="/references">(Shaw et al. 2021)</a>.
+        </p>
+
+        <p>
+          Recall-based questionnaires can extend that snapshot, but they are limited to the patient's
+          memory of recent weeks <a href="/references">(Mp et al. 2019)</a>. Symptom flares that occurred
+          further in the past become increasingly difficult to reconstruct or are overshadowed by the
+          patient's current well-being, producing reports that may not reflect the overall progression
+          of the condition.
+        </p>
+
+        <p>
+          For that reason, support groups, clinical self-management guidelines, and patient-centered
+          chronic-care models commonly recommend maintaining symptom journals to provide a longitudinal
+          picture of daily experiences <a href="/references">(Baggott et al. 2012; Huguet et al. 2015)</a>.
+          Journaling has also been shown to support agency, self-understanding, and goal-directed
+          self-management in chronic conditions <a href="/references">(Ayobi 2017; Schroeder et al. 2019;
+          Wada & Wallace 2022)</a>.
+        </p>
+
+        <p>
+          However, free-text diaries are often too verbose, heterogeneous, and time-consuming for MHPs
+          to interpret within the limited time available in clinical encounters
+          <a href="/references">(Schroeder et al., 2019; Wada & Wallace, 2022; Gu et al., 2025)</a>.
+          A more easily interpretable representation of patient-generated records is needed to make
+          such diaries clinically usable <a href="/references">(Sanchez et al., 2023)</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>On-Device Processing</h2>
+
+        <p>
+          Recent developments in large language models (LLMs) with lower parameter counts, small
+          language models (SLMs), enable natural-language processing directly on edge devices
+          <a href="/references">(Marengo et al. 2024)</a>. This shifts clinical NLP away from remote
+          application programming interface (API) services, which introduce privacy risks and raise
+          concerns regarding electronic health records (EHR)
+          <a href="/references">(Thirunavukarasu et al. 2023)</a>.
+        </p>
+
+        <p>
+          On-device models allow free-text patient-reported outcome measures (PROMs) to be processed
+          locally, supporting a more patient-centered clinical method while maintaining data sovereignty.
+          They open the possibility of transforming symptom diaries into structured representations
+          suitable for integration into clinical assessments without sacrificing the patient's privacy
+          <a href="/references">(Gu et al. 2025)</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Research Gap</h2>
+
+        <p>
+          Existing research primarily focuses on augmenting PROM questionnaires
+          <a href="/references">(MIA-PROM 2025)</a>, relies on server-based LLM providers
+          <a href="/references">(Thirunavukarasu et al. 2023)</a>, or uses open-weight models that
+          remain too computationally demanding for deployment on everyday mobile or edge devices
+          <a href="/references">(Gu et al. 2025)</a>.
+        </p>
+
+        <p>
+          No established approach currently transforms free-text symptom journals into clinically
+          interpretable, structured measures using SLMs that operate fully on the device
+          <a href="/references">(Marengo et al. 2024; Terheyden et al. 2025)</a>. This gap motivates
+          the exploration of on-device SLMs for producing PROM insights from unstructured patient diaries.
+        </p>
+      </section>
+
+      <nav class="page-nav">
+        <a href="/">Home</a>
+        <a href="/approach">The Approach</a>
+      </nav>
+    </article>
+  </main>
+</Layout>
+
+<style>
+  main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--color-accent);
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  p {
+    margin-bottom: 1rem;
+  }
+
+  p a {
+    text-decoration: none;
+  }
+
+  p a:hover {
+    text-decoration: underline;
+  }
+
+  .page-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .page-nav a {
+    text-decoration: none;
+  }
+
+  .page-nav a:hover {
+    text-decoration: underline;
+  }
+</style>

@@ -1,0 +1,222 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const references = [
+  {
+    id: 'ayobi2017',
+    authors: 'Ayobi, A.',
+    year: '2017',
+    title: 'Self-Tracking by People Living with Multiple Sclerosis: Supporting Experiences of Agency in a Chronic Neurological Condition.',
+  },
+  {
+    id: 'baggott2012',
+    authors: 'Baggott, C., Gibson, F., Coll, B., Kletter, R., Zeltzer, P., and Miaskowski, C.',
+    year: '2012',
+    title: 'Initial Evaluation of an Electronic Symptom Diary for Adolescents with Cancer.',
+    journal: 'JMIR Research Protocols',
+    volume: '1, 2, e2175',
+    doi: '10.2196/resprot.2175',
+  },
+  {
+    id: 'gu2025',
+    authors: 'Gu, B., Shao, V., Liao, Z., Carducci, V., Romero Brufau, S., Yang, J., and Desai, R. J.',
+    year: '2025',
+    title: 'Scalable Information Extraction from Free Text Electronic Health Records Using Large Language Models.',
+    journal: 'BMC Medical Research Methodology',
+    volume: '25, 1, 23',
+    doi: '10.1186/s12874-025-02470-z',
+  },
+  {
+    id: 'huguet2015',
+    authors: 'Huguet, A., McGrath, P. J., Wheaton, M., Mackinnon, S. P., Rozario, S., Tougas, M. E., Stinson, J. N., and MacLean, C.',
+    year: '2015',
+    title: 'Testing the Feasibility and Psychometric Properties of a Mobile Diary (myWHI) in Adolescents and Young Adults with Headaches.',
+    journal: 'JMIR mHealth and uHealth',
+    volume: '3, 2, e3879',
+    doi: '10.2196/mhealth.3879',
+  },
+  {
+    id: 'miaprom2025',
+    authors: 'MIA-PROM.',
+    year: '2025',
+    title: 'MIA-PROM – KI-gestütztes System für die Erfassung von PROMs.',
+    url: 'https://mia-prom.de/',
+  },
+  {
+    id: 'mp2019',
+    authors: 'Mp, M., Yuminaga, H., Huizinga, T. W. J., and Knevel, R.',
+    year: '2019',
+    title: 'Mobile Health Applications in Rheumatology: Could They Improve Our Care and Research?',
+    journal: 'International Journal of Clinical Rheumatology',
+    volume: '14, 1',
+    doi: '10.4172/1758-4272.1000223',
+  },
+  {
+    id: 'sanchez2023',
+    authors: 'Parra Sanchez, A. R., Grimberg, M. G., Hanssen, M., Aben, M., Jairth, E., Dhoeme, P., Tsang-A-Sjoe, M. W. P., Voskuyl, A., Jansen, H. J., and van Vollenhoven, R.',
+    year: '2023',
+    title: 'Web-Based eHealth Clinical Decision Support System as a Tool for the Treat-to-Target Management of Patients with Systemic Lupus Erythematosus: Development and Initial Usability Evaluation.',
+    journal: 'BMJ Health & Care Informatics',
+    volume: '30, 1',
+    doi: '10.1136/bmjhci-2023-100811',
+  },
+  {
+    id: 'marengo2024',
+    authors: 'Marengo, M., Lévy, J., and Bibault, J.-E.',
+    year: '2024',
+    title: 'Benchmarking LLMs and SLMs for Patient Reported Outcomes.',
+    journal: 'arXiv:2412.16291',
+    doi: '10.48550/arXiv.2412.16291',
+  },
+  {
+    id: 'schroeder2019',
+    authors: 'Schroeder, J., Karkar, R., Murinova, N., Fogarty, J., and Munson, S. A.',
+    year: '2019',
+    title: 'Examining Opportunities for Goal-Directed Self-Tracking to Support Chronic Condition Management.',
+    journal: 'Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies',
+    volume: '3, 4, 1–26',
+    doi: '10.1145/3369809',
+  },
+  {
+    id: 'shaw2021',
+    authors: 'Shaw, Y., Courvoisier, D. S., Scherer, A., Ciurea, A., Lehmann, T., Jaeger, V. K., Walker, U. A., and Finckh, A.',
+    year: '2021',
+    title: 'Impact of Assessing Patient-Reported Outcomes with Mobile Apps on Patient–Provider Interaction.',
+    journal: 'RMD Open',
+    volume: '7, 1',
+    doi: '10.1136/rmdopen-2021-001566',
+  },
+  {
+    id: 'terheyden2025',
+    authors: 'Terheyden, J. H., Pielka, M., Schneider, T., Holz, F. G., and Sifa, R.',
+    year: '2025',
+    title: 'A New Generation of Patient-Reported Outcome Measures with Large Language Models.',
+    journal: 'Journal of Patient-Reported Outcomes',
+    volume: '9, 1, 34',
+    doi: '10.1186/s41687-025-00867-4',
+  },
+  {
+    id: 'thirunavukarasu2023',
+    authors: 'Thirunavukarasu, A. J., Ting, D. S. J., Elangovan, K., Gutierrez, L., Tan, T. F., and Ting, D. S. W.',
+    year: '2023',
+    title: 'Large Language Models in Medicine.',
+    journal: 'Nature Medicine',
+    volume: '29, 8, 1930–1940',
+    doi: '10.1038/s41591-023-02448-8',
+  },
+  {
+    id: 'wada2022',
+    authors: 'Wada, M., and Wallace, J. R.',
+    year: '2022',
+    title: 'Designing Technologies for Self-Care: Describing the Lived Experiences of Individuals with Rheumatoid Arthritis.',
+    journal: 'Human Factors in Healthcare',
+    volume: '2, 100025',
+    doi: '10.1016/j.hfh.2022.100025',
+  },
+];
+---
+
+<Layout title="References">
+  <main>
+    <article>
+      <h1>References</h1>
+
+      <ul class="references">
+        {references.map(ref => (
+          <li id={ref.id}>
+            <span class="authors">{ref.authors}</span>
+            <span class="year">{ref.year}.</span>
+            <span class="title">{ref.title}</span>
+            {ref.journal && <span class="journal">{ref.journal}</span>}
+            {ref.volume && <span class="volume">{ref.volume}.</span>}
+            {ref.doi && (
+              <a href={`https://doi.org/${ref.doi}`} target="_blank" rel="noopener noreferrer">
+                doi:{ref.doi}
+              </a>
+            )}
+            {ref.url && (
+              <a href={ref.url} target="_blank" rel="noopener noreferrer">
+                {ref.url}
+              </a>
+            )}
+          </li>
+        ))}
+      </ul>
+
+      <nav class="page-nav">
+        <a href="/approach">The Approach</a>
+        <a href="/">Home</a>
+      </nav>
+    </article>
+  </main>
+</Layout>
+
+<style>
+  main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .references {
+    list-style: none;
+  }
+
+  .references li {
+    margin-bottom: 1.5rem;
+    padding-left: 2rem;
+    text-indent: -2rem;
+  }
+
+  .authors {
+    color: var(--color-text);
+  }
+
+  .year {
+    color: var(--color-muted);
+    margin-left: 0.25rem;
+  }
+
+  .title {
+    font-style: italic;
+  }
+
+  .journal {
+    color: var(--color-muted);
+  }
+
+  .volume {
+    color: var(--color-muted);
+  }
+
+  .references a {
+    text-decoration: none;
+    word-break: break-all;
+  }
+
+  .references a:hover {
+    text-decoration: underline;
+  }
+
+  .page-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .page-nav a {
+    text-decoration: none;
+    color: var(--color-accent);
+  }
+
+  .page-nav a:hover {
+    text-decoration: underline;
+  }
+</style>
