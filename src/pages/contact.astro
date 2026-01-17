@@ -1,0 +1,56 @@
+---
+// ABOUTME: Contact and about page with project creator info and links
+// ABOUTME: Displays academic context, motivation, and open source resources
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="About & Contact">
+	<main>
+		<hr />
+		<h1>About & Contact</h1>
+
+		<p>
+			Wolfsbit is created by <strong>Fabian Morón Zirfas</strong> as an research artifact
+			of a master's studies in <mark>Speculative Software Design</mark> at the University
+			of Applied Sciences Potsdam (FH Potsdam), supervised by Professor Reto Wettach.
+		</p>
+
+		<p>
+			The project explores how <mark>privacy-first health journaling</mark> could
+			look like and if it can be run and analysed entirely on your device using Small
+			Language Models (SLM).
+		</p>
+
+		<h2>Get in Touch</h2>
+
+		<p>
+			<a href="mailto:wolfsbit@inpyjamas.dev">wolfsbit@inpyjamas.dev</a>
+		</p>
+
+		<h2>Open Source</h2>
+
+		<p>
+			The project will be open sourced. Repositories and model fine tuning are
+			available on GitHub and Huggingface:
+		</p>
+
+		<ul>
+			<li>
+				<a href="https://github.com/ff6347/wolfsbit">App</a> — iOS application
+			</li>
+			<li>
+				<a href="https://github.com/ff6347/wolfsbit-site">Website</a> — this site
+			</li>
+			<li>
+				<a href="https://github.com/ff6347/wolfsbit-ml">ML</a> — model training
+			</li>
+			<li>
+				<a href="https://huggingface.co/ff6347/wolfsbit-diary-scorer"
+					>Huggingface</a
+				> — model weights
+			</li>
+		</ul>
+
+		<hr />
+	</main>
+</Layout>
