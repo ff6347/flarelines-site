@@ -1,12 +1,14 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import imgDarkEn from "../assets/dark-en-01.png";
 ---
 
 <Layout title="Home">
 	<main>
 		<div class="screenshot-placeholder">
-			<img
-				src="/dark-en-01.png"
+			<Image
+				src={imgDarkEn}
 				alt="a screenshot of the app asking: how are you doing today? Iam feeling fine thanks for asking! With icons at the bottom that show. a Microfone, a database, a question mark, a cog wheel, and a keyboard. On the upper right corner there is a rounded button with an arrow to the right"
 			/>
 		</div>
