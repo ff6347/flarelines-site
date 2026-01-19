@@ -5,7 +5,10 @@ import Layout from "../layouts/Layout.astro";
 <Layout title="Home">
 	<main>
 		<div class="screenshot-placeholder">
-			<span>App Screenshot</span>
+			<img
+				src="/dark-en-01.png"
+				alt="a screenshot of the app asking: how are you doing today? Iam feeling fine thanks for asking! With icons at the bottom that show. a Microfone, a database, a question mark, a cog wheel, and a keyboard. On the upper right corner there is a rounded button with an arrow to the right"
+			/>
 		</div>
 		<hr />
 		<h1>Wolfsbit</h1>
@@ -84,12 +87,17 @@ import Layout from "../layouts/Layout.astro";
 <style>
 	.screenshot-placeholder {
 		aspect-ratio: 9 / 16;
-		max-width: 280px;
+		max-width: 430px;
 		margin: 0 auto 2rem;
-		border: 1px dashed var(--color-text);
+		border: 2px dashed white;
 		display: flex;
 		align-items: center;
 		justify-content: center;
+	}
+	img {
+		max-width: 60%;
+		height: auto;
+		box-shadow: 10px 10px 2px oklch(0.9 0 0);
 	}
 
 	.screenshot-placeholder span {
