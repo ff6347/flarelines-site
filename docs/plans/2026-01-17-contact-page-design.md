@@ -30,12 +30,12 @@ Replace the mailto link in navigation with a proper `/contact` page that include
 
 **Heading:** Get in Touch / Open Source
 
-- Email: wolfsbit@inpyjamas.dev (mailto link)
+- Email: flarelines@inpyjamas.dev (mailto link)
 - GitHub repositories:
-  - App: https://github.com/ff6347/wolfsbit
-  - Website: https://github.com/ff6347/wolfsbit-site
-  - ML: https://github.com/ff6347/wolfsbit-ml
-- Huggingface: https://huggingface.co/ff6347/wolfsbit-diary-scorer
+  - App: https://github.com/ff6347/flarelines
+  - Website: https://github.com/ff6347/flarelines-site
+  - ML: https://github.com/ff6347/flarelines-ml
+- Huggingface: https://huggingface.co/ff6347/flarelines-diary-scorer
 
 ## File Changes
 
@@ -45,18 +45,18 @@ Replace the mailto link in navigation with a proper `/contact` page that include
    - Uses `<mark>` tags for key terms
 
 2. **Update `src/components/Nav.astro`**
-   - Change href from `mailto:wolfsbit@inpyjamas.dev` to `/contact`
+   - Change href from `mailto:flarelines@inpyjamas.dev` to `/contact`
 
 ## Content Copy
 
 ```
-Wolfsbit is created by Fabian Morón Zirfas as part of a master's thesis in
+Flarelines is created by Fabian Morón Zirfas as part of a master's thesis in
 Speculative Software Design at the University of Applied Sciences Potsdam
 (FH Potsdam), supervised by Professor Reto Wettach.
 
 The project explores what privacy-first health journaling could look like
 when AI runs entirely on your device. Existing symptom trackers often require
-cloud accounts, collect data, or feel clinical. Wolfsbit asks: what if the
+cloud accounts, collect data, or feel clinical. Flarelines asks: what if the
 tool trusted you with your own data?
 
 This work wouldn't exist without the support of fellow students in the

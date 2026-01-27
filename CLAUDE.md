@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Marketing website for Wolfsbit, a chronic illness journaling app with on-device AI. Part of a master's thesis in Speculative Software Design at FH Potsdam. The site is a static Astro site with no JavaScript frameworks.
+Marketing website for Flarelines, a chronic illness journaling app with on-device AI. Part of a master's thesis in Speculative Software Design at FH Potsdam. The site is a static Astro site with no JavaScript frameworks.
 
 ## Commands
 
